@@ -70,6 +70,7 @@ window.star = [
   "* கர்த்தரை தேடின நாட்களெல்லாம் Kartharai Thedina",
   "*** காக்கும் தெய்வம் இயேசு இருக்க Kakkum deivam yesu iruka",
   "** கூடுமே எல்லாம் கூடுமே Koodume Ellam Koodume",
+  "** சிங்கக் குட்டிகள் Singa Kuttigal",
   "*** சிலுவையில் நிழலில் அனுதினம் அடியான் Siluvaiyin Nizhalil",
   "* தளர்ந்து போன கைகளை திடப்படுத்துங்கள் Thalarnthu pona kaikalai",
   "* தனிமையின் பாதையில் Thanimaiyin Paathaiyil",
